@@ -149,6 +149,6 @@ This tool is provided as-is, without warranty, to assist trained analysts. It do
 
 ## License
 
-Released under the [MIT License](LICENSE). Change "MIT" to match what you chose.
+Released under the [MIT License](LICENSE).
 
 The language models this tool can use are **not** covered by this license. Each model has its own license and terms of use, so review them before using or redistributing them.
