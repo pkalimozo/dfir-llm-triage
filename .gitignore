@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.gradio/
+flagged/
+
+# Never commit evidence or case data
+*.evtx
+*.pcap
+*.mem
+*.raw
+cases/
+evidence/
